@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rohit Bucche — Developer & Security Enthusiast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursor-trail"></div>
+  <div class="noise"></div>
+
+  <nav id="navbar">
+    <div class="nav-logo">RB<span class="dot">.</span></div>
+    <div class="nav-links">
+      <a href="#hero" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#hero" class="mob-link">Home</a>
+    <a href="#about" class="mob-link">About</a>
+    <a href="#skills" class="mob-link">Skills</a>
+    <a href="#projects" class="mob-link">Projects</a>
+    <a href="#contact" class="mob-link">Contact</a>
+  </div>
+
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span> Available for opportunities
+      </div>
+      <h1 class="hero-title">
+        <span class="reveal-line">Hey, I'm</span>
+        <span class="reveal-line name-line">Rohit <em>Bucche</em></span>
+      </h1>
+      <p class="hero-sub">
+        Full Stack Developer &amp; Cybersecurity Enthusiast<br>
+        <span class="typed-text" id="typed"></span><span class="cursor-blink">|</span>
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="Rohit_Bucche_Resume.pdf" download class="btn-secondary"><i class="fa-solid fa-download"></i> Download CV</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/RohitBucche" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/rohit-bucche" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:rohitbucche@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="photo-ring"></div>
+      <div class="photo-ring r2"></div>
+      <div class="hero-photo">
+        <img src="Picsart_24-07-29_01-52-00-479.png" alt="Rohit Bucche" onerror="this.style.display='none';this.parentElement.classList.add('no-img')" />
+        <div class="photo-fallback">RB</div>
+      </div>
+      <div class="floating-tag t1"><i class="fa-brands fa-python"></i> Python</div>
+      <div class="floating-tag t2"><i class="fa-solid fa-shield-halved"></i> Cybersec</div>
+      <div class="floating-tag t3"><i class="fa-brands fa-react"></i> React</div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="section-label">01 — About</div>
+    <div class="about-grid">
+      <div class="about-text">
+        <h2 class="section-title">Who Am I<span class="accent">?</span></h2>
+        <p>I'm a <strong>B.Tech Computer Engineering</strong> student at G H Raisoni College of Engineering &amp; Management, Pune (Class of 2027), with a passion for building things that live on the internet and securing them.</p>
+        <p>My world sits at the crossroads of <strong>Full Stack Development</strong>, <strong>Cybersecurity</strong>, and <strong>AI/ML</strong>. I love crafting end-to-end solutions — from RESTful backends to polished frontends — and I'm equally fascinated by how attackers think, because it makes me build better defenses.</p>
+        <p>When I'm not coding, I'm sharpening strategy on the chessboard — I won <strong>1st place</strong> at my college chess tournament. Both skills require the same mindset: anticipate, adapt, execute.</p>
+        <div class="about-chips">
+          <span class="chip">🎓 B.Tech CSE</span>
+          <span class="chip">📍 Pune, India</span>
+          <span class="chip">♟ Chess Champion</span>
+          <span class="chip">🔒 Ethical Hacking</span>
+          <span class="chip">🤖 AI/ML Explorer</span>
+        </div>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <span class="stat-num" data-target="3">0</span>
+          <span class="stat-label">Major Projects</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-target="5">0</span>
+          <span class="stat-label">Languages Known</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-target="1">0</span>
+          <span class="stat-label">Tournament Win 🏆</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-target="2027">0</span>
+          <span class="stat-label">Graduation Year</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-label">02 — Skills</div>
+    <h2 class="section-title">My Toolkit<span class="accent">.</span></h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3 class="group-title"><i class="fa-solid fa-code"></i> Languages</h3>
+        <div class="skill-bars">
+          <div class="skill-item">
+            <div class="skill-info"><span>Python</span><span>70%</span></div>
+            <div class="skill-bar"><div class="bar-fill" data-width="70"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>JavaScript</span><span>60%</span></div>
+            <div class="skill-bar"><div class="bar-fill" data-width="60"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>C / C++</span><span>75%</span></div>
+            <div class="skill-bar"><div class="bar-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>SQL</span><span>60%</span></div>
+            <div class="skill-bar"><div class="bar-fill" data-width="60"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3 class="group-title"><i class="fa-solid fa-layer-group"></i> Web & Frameworks</h3>
+        <div class="skill-bars">
+          <div class="skill-item">
+            <div class="skill-info"><span>HTML / CSS</span><span>80%</span></div>
+            <div class="skill-bar"><div class="bar-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>React.js</span><span>65%</span></div>
+            <div class="skill-bar"><div class="bar-fill" data-width="65"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Node.js / Express</span><span>65%</span></div>
+            <div class="skill-bar"><div class="bar-fill" data-width="65"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3 class="group-title"><i class="fa-solid fa-shield-halved"></i> Security & Tools</h3>
+        <div class="skill-tags">
+          <span class="stag">Kali Linux</span>
+          <span class="stag">Wireshark</span>
+          <span class="stag">Ubuntu</span>
+          <span class="stag">IoT / ESP32</span>
+          <span class="stag">OpenCV</span>
+          <span class="stag">Network Security</span>
+          <span class="stag">Steganography</span>
+          <span class="stag">Cryptography</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3 class="group-title"><i class="fa-solid fa-brain"></i> Concepts</h3>
+        <div class="skill-tags">
+          <span class="stag">DSA</span>
+          <span class="stag">DBMS</span>
+          <span class="stag">Networking</span>
+          <span class="stag">AI / ML</span>
+          <span class="stag">Cybersecurity</span>
+          <span class="stag">Embedded Systems</span>
+          <span class="stag">Federated Learning</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-label">03 — Projects</div>
+    <h2 class="section-title">What I've Built<span class="accent">.</span></h2>
+    <div class="projects-grid">
+      <div class="project-card featured">
+        <div class="proj-header">
+          <div class="proj-icon"><i class="fa-solid fa-video"></i></div>
+          <div class="proj-links">
+            <a href="https://github.com/RohitBucche" target="_blank"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+        <span class="proj-tag">Full Stack · AI</span>
+        <h3>AI Ads Generator</h3>
+        <p>A full-stack AI application that generates short marketing videos from product and model images. Integrates AI APIs for script generation, voice-over synthesis, and visual content creation with a complete pipeline to produce polished final videos.</p>
+        <div class="proj-stack">
+          <span>Node.js</span><span>Express</span><span>AI APIs</span><span>HTML/CSS/JS</span>
+        </div>
+        <span class="proj-period">Feb 2026 – Present</span>
+      </div>
+      <div class="project-card">
+        <div class="proj-header">
+          <div class="proj-icon"><i class="fa-solid fa-wifi"></i></div>
+          <div class="proj-links">
+            <a href="https://github.com/RohitBucche" target="_blank"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+        <span class="proj-tag">IoT · Security</span>
+        <h3>Network Jamming Detection</h3>
+        <p>Designed a Wi-Fi jamming detection system using ESP32-WROOM-32U. Monitors signal strength in real-time to detect anomalies, triggering automated alerts for suspicious network disruptions.</p>
+        <div class="proj-stack">
+          <span>ESP32</span><span>IoT</span><span>Wireshark</span><span>Network Security</span>
+        </div>
+        <span class="proj-period">Jan – May 2025</span>
+      </div>
+      <div class="project-card">
+        <div class="proj-header">
+          <div class="proj-icon"><i class="fa-solid fa-image"></i></div>
+          <div class="proj-links">
+            <a href="https://github.com/RohitBucche" target="_blank"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+        <span class="proj-tag">Python · Security</span>
+        <h3>Image Steganography</h3>
+        <p>Secure steganography system to hide and retrieve text within images by encoding into RGB pixel values without visible distortion, with password-based authentication for decryption.</p>
+        <div class="proj-stack">
+          <span>Python</span><span>OpenCV</span><span>Cryptography</span>
+        </div>
+        <span class="proj-period">Oct – Dec 2024</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <div class="section-label">04 — Recognition</div>
+    <h2 class="section-title">Achievements<span class="accent">.</span></h2>
+    <div class="achievements-list">
+      <div class="ach-card">
+        <div class="ach-icon">🏆</div>
+        <div class="ach-content">
+          <h3>1st Place — College Chess Tournament</h3>
+          <p>G H Raisoni College of Engineering &amp; Management, Pune. Demonstrated strong analytical thinking, strategic decision-making, and competitive composure.</p>
+        </div>
+        <div class="ach-year">2024</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">🎓</div>
+        <div class="ach-content">
+          <h3>B.Tech Computer Engineering — GHRCEM</h3>
+          <p>Pursuing degree with focus on Cybersecurity, AI/ML, and Full Stack Development. Expected graduation 2027.</p>
+        </div>
+        <div class="ach-year">2027</div>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon">🔒</div>
+        <div class="ach-content">
+          <h3>Cybersecurity Hardware Project</h3>
+          <p>Built a practical Wi-Fi jamming detection system using ESP32, combining IoT and network security in a real-world implementation.</p>
+        </div>
+        <div class="ach-year">2025</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-label">05 — Contact</div>
+    <h2 class="section-title">Let's Connect<span class="accent">.</span></h2>
+    <p class="contact-sub">Have a project in mind, want to collaborate, or just want to say hi? My inbox is open.</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <a href="mailto:rohitbucche@gmail.com" class="contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <span class="ci-label">Email</span>
+            <span class="ci-val">rohitbucche@gmail.com</span>
+          </div>
+        </a>
+        <a href="tel:+918799856651" class="contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <span class="ci-label">Phone</span>
+            <span class="ci-val">+91 87998 56651</span>
+          </div>
+        </a>
+        <a href="https://linkedin.com/in/rohit-bucche" target="_blank" class="contact-item">
+          <i class="fa-brands fa-linkedin-in"></i>
+          <div>
+            <span class="ci-label">LinkedIn</span>
+            <span class="ci-val">rohit-bucche</span>
+          </div>
+        </a>
+        <a href="https://github.com/RohitBucche" target="_blank" class="contact-item">
+          <i class="fa-brands fa-github"></i>
+          <div>
+            <span class="ci-label">GitHub</span>
+            <span class="ci-val">RohitBucche</span>
+          </div>
+        </a>
+      </div>
+      <form class="contact-form" id="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="your@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="What's on your mind?" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary full-w">
+          <i class="fa-solid fa-paper-plane"></i> Send Message
+        </button>
+        <p class="form-note" id="form-note"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">RB<span class="dot">.</span></div>
+      <p>Designed &amp; Built by <strong>Rohit Bucche</strong></p>
+      <p class="footer-copy">© 2025 — All rights reserved</p>
+      <div class="footer-socials">
+        <a href="https://github.com/RohitBucche" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/rohit-bucche" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:rohitbucche@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
